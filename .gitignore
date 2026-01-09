@@ -9,8 +9,7 @@ lerna-debug.log*
 
 node_modules
 dist
-dist-ssr
-README.md 
+dist-ssr 
 package-lock.json
 package.json
 vite.config.js 
